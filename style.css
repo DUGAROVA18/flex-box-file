@@ -1,0 +1,53 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    background: #f3f3f3;
+}
+
+
+.wrap {
+    max-width: 1200px;
+    margin: 24px auto;
+    padding: 0 20px;
+}
+
+
+.hero {
+    background: #1e3a8a; 
+    padding: 28px;
+    border-radius: 4px;
+    color: white;
+}
+
+.title {
+    margin: 0;
+    font-size: 32px;
+}
+
+.subtitle {
+    margin-top: 6px;
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+
+.cards {
+    margin-top: 26px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: white;
+    height: 110px;
+    border: 1px solid rgba(0,0,0,0.1);
+    border-radius: 4px;
+}
+
+
+
